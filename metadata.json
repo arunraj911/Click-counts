@@ -1,0 +1,6 @@
+{
+  "name": "ClickPulse — Volume & Custom Button Counter",
+  "description": "A tactile counter controlled by hardware volume buttons, keyboard or mouse triggers, or any custom button you describe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
